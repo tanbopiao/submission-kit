@@ -1,0 +1,17 @@
+{
+ "package": "/tmp/sk_test/pkg_bad",
+ "steps": [
+  {
+   "step": "file",
+   "path": "episode_bad.csv",
+   "ok": true
+  },
+  {
+   "step": "report_hash",
+   "claimed": "b11f5eb8a7fdc5650fd7fdede67390d190bc136d6f6c04943a15941a2c5580a9",
+   "recomputed": "b11f5eb8a7fdc5650fd7fdede67390d190bc136d6f6c04943a15941a2c5580a9",
+   "ok": true
+  }
+ ],
+ "verdict": "VERIFIED"
+}
