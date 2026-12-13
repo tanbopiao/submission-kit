@@ -1,0 +1,27 @@
+{
+ "package": "/tmp/sk_test/pkg_good",
+ "steps": [
+  {
+   "step": "file",
+   "path": "calib.json",
+   "ok": true
+  },
+  {
+   "step": "file",
+   "path": "episode_001.csv",
+   "ok": true
+  },
+  {
+   "step": "file",
+   "path": "episode_002.csv",
+   "ok": true
+  },
+  {
+   "step": "report_hash",
+   "claimed": "f3827978127ef1d164d44490d3617c8582d6e9a2cee9f24bb6e7fec06db225e4",
+   "recomputed": "f3827978127ef1d164d44490d3617c8582d6e9a2cee9f24bb6e7fec06db225e4",
+   "ok": true
+  }
+ ],
+ "verdict": "VERIFIED"
+}
