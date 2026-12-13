@@ -1,0 +1,20 @@
+{
+ "package": "/tmp/sk_test/pkg_good",
+ "kit_version": "submission-kit/0.1",
+ "manifest_count": 3,
+ "metadata": {
+  "name": "demo-good",
+  "robot": "QINGLOONG",
+  "task": "人机交互_可乐",
+  "scene": "lab",
+  "device": "qinglong-v1",
+  "collected_at": "2026-12-14",
+  "license": "CC-BY-4.0",
+  "consent": "declared"
+ },
+ "grade": null,
+ "grade_note": "hengzhen not available; structural check only",
+ "findings": [],
+ "verdict": "PASS",
+ "report_hash": "f3827978127ef1d164d44490d3617c8582d6e9a2cee9f24bb6e7fec06db225e4"
+}
