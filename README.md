@@ -62,3 +62,12 @@ python3 submission_kit.py verify -p ./pkg
 2. **报告哈希防篡改强度有限**：verify 复算报告哈希能发现"报告与数据不一致"，但若攻击者同时重写报告与哈希则无法发现（需签名或链式哈希，候 v1）。
 3. 质量分级集成路径为占位（`../quality_grade_src`），待模块部署后实测。
 4. metadata.yaml 解析为极简子集（仅顶层 key: value），复杂 YAML 待需要时升级。
+
+## Agent 一键接入
+
+```bash
+python3 submission_kit.py pack --src ./my_data --name demo --robot QINGLOONG \
+```
+
+- 自装手册：[docs/agent-setup.md](docs/agent-setup.md)
+- 技能卡：[SKILL.md](SKILL.md)
